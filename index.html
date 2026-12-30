@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>KOSI makhana from Purnea, Bihar</title>
+<meta name="description" content="Makhana (fox nuts) bought from growers around Purnea, Bihar, popped, graded and packed. Retail packs across India, bulk and export enquiries welcome.">
+<meta property="og:title" content="Makhana from the ponds of Mithila">
+<meta property="og:image" content="./img/pouch-salt.webp">
+<meta name="theme-color" content="#4a1552">
+<link rel="icon" type="image/svg+xml" href="./img/icon.svg">
+<link rel="apple-touch-icon" href="./img/icon-180.png">
+  <script type="module" crossorigin src="./assets/index-BhpOSRMP.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-gO-Qw9B_.css">
+</head>
+<body>
+<a class="skip" href="#shop">Skip to shop</a>
+<header id="top">
+  <a class="logo" href="#story" data-brand="small" aria-label="KOSI home"></a>
+  <nav aria-label="Main"><a href="#shop">Shop</a><a href="#sizes">Sizes</a><a href="#export">Bulk and export</a><a href="#growers" lang="hi">किसान</a></nav>
+  <button id="cartBtn" type="button">Cart <b id="cartCount">0</b></button>
+</header>
+
+<main>
+<section id="story" aria-label="How makhana is made">
+  <div id="stage">
+    <div class="field dawn"></div>
+    <canvas id="gl" aria-hidden="true"></canvas>
+    <img id="poster" src="./img/pouch-salt.webp" alt="" hidden>
+
+    <div id="packs" role="group" aria-label="Choose a flavour"></div>
+    <div class="beat hero" data-in="-1" data-out=".05">
+      <h1>Makhana from the ponds of Mithila</h1>
+      <div><p>Bought from the people who grow it. Popped, graded and packed close to the water.</p>
+      <p class="acts"><a class="btn sun" href="#shop">Shop packs</a><a class="btn line" href="#export">Bulk and export</a></p></div>
+    </div>
+    <div class="beat" data-in=".215" data-out=".315"><h2>Before it is white, it is a black seed in the mud</h2><p>Fox nut grows under huge thorned leaves. Growers wade and dive to gather the seed from the pond floor by hand.</p></div>
+    <div class="beat dark" data-in=".375" data-out=".46"><h2>Dried in the sun, sorted through sieves</h2><p>Seeds of one size heat at one speed. Good sieving is why a good batch pops evenly.</p></div>
+    <div class="beat" data-in=".50" data-out=".575"><h2>Roasted, rested, roasted again</h2><p>The seeds go into a hot iron pan, rest while the moisture settles, then go back over the fire.</p></div>
+    <div class="beat" data-in=".645" data-out=".715"><h2>One strike, and it bursts</h2><p>The hot shell cracks and the inside puffs up white in an instant. No batter and no frying.</p></div>
+    <div class="beat" data-in=".765" data-out=".885"><h2>Sealed while it is still crisp</h2><p>Makhana drinks moisture from the air, so it goes straight into a thick pouch with a zip.</p></div>
+    <div class="beat pick" id="pick" data-in=".945" data-out="9">
+      <h2 id="pkName" aria-live="polite"></h2><p id="pkNote"></p>
+      <p class="acts"><button class="btn" id="pkAdd" type="button"></button></p>
+      <p class="fine">Tap a packet to pop it open.</p>
+    </div>
+  </div>
+</section>
+
+<section id="shop" class="band">
+  <div class="head"><h2>Pick your packs</h2><p>Free delivery in India above <span id="freeAt"></span>. <span id="sample"></span></p></div>
+  <div id="grid"></div>
+</section>
+
+<section id="sizes" class="band">
+  <div class="head"><h2>Bigger is dearer. Pick what the job needs.</h2><p>Traders sort makhana by <em>suta</em>, an old measure of width. Tap a size to see it next to a one rupee coin.</p></div>
+  <div class="bench"><div id="bench" aria-hidden="true"></div><div class="ctl"><div id="suta" role="group" aria-label="Makhana size"></div><p id="sutaUse" aria-live="polite"></p><p class="fine">Widths are approximate. Sizes vary a little between lots.</p></div></div>
+</section>
+
+<section id="export" class="band">
+  <div class="globe"><canvas id="globe" role="img" aria-label="Globe with routes leading out from Purnea"></canvas></div>
+  <div>
+    <h2>From Purnea to your port</h2>
+    <p>Bulk sacks, retail pouches or your own label. Tell us the size, quantity and destination and we will send a quote and a sample plan.</p>
+    <p class="fine">Popped makhana ships under HS code 2008 19 21.</p>
+    <form id="quote" novalidate>
+      <label>Your name<input id="qName" name="name" autocomplete="name" required></label>
+      <label>Phone or email<input id="qContact" name="contact" required></label>
+      <label>Size<select id="qSize" name="size"></select></label>
+      <label>Quantity in kg<input id="qQty" name="qty" type="number" min="1" inputmode="numeric" placeholder="500" required></label>
+      <label class="wide">Deliver to<input id="qDest" name="dest" placeholder="City and country" required></label>
+      <button class="btn sun wide" type="submit">Ask for a quote</button>
+      <p class="msg wide" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<section id="growers" class="band">
+  <div lang="hi"><h2>मखाना उगाते हैं? सीधे हमें बेचिए।</h2><p>हम पूर्णिया और आसपास के किसानों से गुड़ी और मखाना खरीदते हैं। अपना नाम, गाँव और मात्रा भेजिए, हम आपको फ़ोन करेंगे।</p></div>
+  <form id="grower" novalidate lang="hi">
+    <label>नाम<input id="gName" name="name" autocomplete="name" required></label>
+    <label>गाँव / प्रखंड<input id="gPlace" name="place" required></label>
+    <label>मात्रा (किलो)<input id="gQty" name="qty" type="number" min="1" inputmode="numeric" required></label>
+    <button class="btn plum" type="submit">WhatsApp पर भेजें</button><p class="msg" role="status"></p>
+  </form>
+  <p class="en">Growers: we buy seed and popped makhana directly around Purnea. Send your name, village and quantity.</p>
+</section>
+
+<section id="faq" class="band">
+  <h2>Good to know</h2>
+  <div>
+    <details open><summary>Is makhana the same as fox nut and lotus seed?</summary><p>Makhana and fox nut are the same thing: the popped seed of <i>Euryale ferox</i>, a thorny water lily. Lotus seed comes from a different plant, though the names often get mixed up.</p></details>
+    <details><summary>How do I keep it crisp?</summary><p>Close the zip and keep it away from steam. If it softens, stir it in a dry pan on low heat for a few minutes and it comes back.</p></details>
+    <details><summary>Which pack should I buy for kheer or curry?</summary><p>Phool makhana. It is plain, so it takes on whatever you cook it in. The flavoured packs are for eating as they are.</p></details>
+    <details><summary>How do I pay?</summary><p>Your cart becomes an order message on WhatsApp. We confirm stock and delivery, then send a payment link.</p></details>
+    <details><summary>Can you pack under my brand?</summary><p>Yes, ask through the bulk form with your pouch size and quantity.</p></details>
+  </div>
+</section>
+</main>
+
+<footer class="band"><p class="mark" data-brand></p><div><p>Makhana from <span data-place></span></p><p id="legal"></p><p><a href="#shop">Shop</a> <a href="#export">Bulk and export</a> <a href="#growers">Growers</a> <a href="#story">Back to the pond</a></p></div></footer>
+
+<dialog id="cart" aria-label="Cart">
+  <div class="top"><h2>Your cart</h2><button id="cartClose" type="button" aria-label="Close cart">Close</button></div>
+  <div id="lines"></div>
+  <form id="order" novalidate>
+    <dl id="sums"></dl>
+    <label>Name<input id="oName" name="name" autocomplete="name" required></label>
+    <label>Phone<input id="oPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required></label>
+    <label>Address<textarea id="oAddr" name="addr" rows="2" autocomplete="street-address" required></textarea></label>
+    <label>PIN code<input id="oPin" name="pin" inputmode="numeric" maxlength="6" autocomplete="postal-code" required></label>
+    <button class="btn sun" type="submit">Order on WhatsApp</button><p class="msg" role="status"></p>
+  </form>
+</dialog>
+</body>
+</html>
